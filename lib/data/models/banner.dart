@@ -17,7 +17,6 @@ class AppBanner {
     required this.order,
     required this.createdAt,
   });
-
   final String id;
   final String title;
   final String subtitle;
